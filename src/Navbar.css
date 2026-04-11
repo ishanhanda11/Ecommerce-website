@@ -1,0 +1,44 @@
+.gradient-navbar {
+  background: linear-gradient(135deg, #4F46E5, #9333EA);
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+  font-size: 1.4rem;
+}
+
+.nav-link {
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #22D3EE !important;
+}
+
+.btn-light {
+  border-radius: 25px;
+  padding: 6px 18px;
+  transition: 0.3s;
+}
+
+.btn-light:hover {
+  background-color: #22D3EE;
+  color: #000;
+}
+
+.signup-btn {
+  background: linear-gradient(135deg, #22D3EE, #3B82F6);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 6px 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: linear-gradient(135deg, #3B82F6, #22D3EE);
+  transform: scale(1.05);
+  color: white;
+}

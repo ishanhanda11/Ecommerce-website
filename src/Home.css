@@ -1,0 +1,62 @@
+/* 🔥 Hero Section */
+.hero-section {
+  height: 60vh;
+  background: linear-gradient(135deg, #4F46E5, #9333EA);
+}
+
+/* 🛍️ Products Section */
+.products-section {
+  background-color: #020617;
+}
+
+/* 🎴 Card Styling */
+.product-card {
+  background-color: #0F172A;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* 🖼️ Image */
+.product-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* 🧾 Text */
+.card-title {
+  color: #E2E8F0;
+}
+/* Description (make it lighter) */
+.card-text {
+  color: #cfd1d7;  /* brighter soft text */
+}
+
+/* Price (make it stand out) */
+.price {
+  color: #22D3EE;  /* cyan highlight */
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+
+
+/* 🔘 Buttons */
+.signup-btn {
+  background: linear-gradient(135deg, #22D3EE, #3B82F6);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  transform: scale(1.05);
+  color: white;
+}
